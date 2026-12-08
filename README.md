@@ -43,3 +43,7 @@ for the pieces we built on. MIT, like llama.cpp.
 - [FINDINGS-serving-economics.md](FINDINGS-serving-economics.md): thinking vs best-of-N wall time at ~9 tok/s, why parallel
   decode does not scale with CPU-resident experts, per-request reasoning caps, a one-token logprob judge on a side GPU, and
   gated thinking with a seeded think block (`quality/gated_think.py`, `quality/rejudge.py`).
+
+---
+
+*Open frontier questions & prior-art calls: [nulspec.com/questions](https://nulspec.com/questions/) · Minimal Viable Corpus v1.1 (`btih:6bb952396faccd6d30d9b3e5b76d51b30582cc0b`) — pointers to earlier work or concrete counterexamples are welcome.*
